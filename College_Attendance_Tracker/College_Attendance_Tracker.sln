@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "College_Attendance_Tracker", "College_Attendance_Tracker.csproj", "{B0A4C876-35A4-4031-8FE7-2E5E317948A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clg Tables", "..\Clg Tables\Clg Tables.csproj", "{11335CAD-2E91-4FE8-B136-9D41926D39D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0A4C876-35A4-4031-8FE7-2E5E317948A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0A4C876-35A4-4031-8FE7-2E5E317948A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0A4C876-35A4-4031-8FE7-2E5E317948A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0A4C876-35A4-4031-8FE7-2E5E317948A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11335CAD-2E91-4FE8-B136-9D41926D39D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11335CAD-2E91-4FE8-B136-9D41926D39D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11335CAD-2E91-4FE8-B136-9D41926D39D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11335CAD-2E91-4FE8-B136-9D41926D39D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {10B9F392-6612-4FAA-991A-BB40F174C1B7}
+	EndGlobalSection
+EndGlobal
